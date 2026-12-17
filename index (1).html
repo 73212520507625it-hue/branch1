@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Creative World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f5f3ff;
+    color: #252044;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 15px #ddd;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #7653d6;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 22px;
+    font-weight: bold;
+}
+
+/* Home */
+.home {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #d8c9ff, #fce1f2, #c8e8ff);
+}
+
+.home h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    animation: appear 1.5s ease;
+}
+
+.home h1 span {
+    color: #7653d6;
+}
+
+.home p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #7653d6;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #4d32a0;
+    transform: scale(1.08);
+}
+
+/* About */
+section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    color: #7653d6;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    width: 260px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #ddd;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 12px 25px #c5b5f5;
+}
+
+.card h3 {
+    color: #7653d6;
+    margin: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.emoji {
+    font-size: 45px;
+}
+
+/* Contact */
+.contact {
+    background: #e8e0ff;
+}
+
+footer {
+    background: #252044;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile */
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .home h1 {
+        font-size: 36px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">✦ My Website</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="home" id="home">
+    <div>
+        <h1>Welcome to <span>My World!</span></h1>
+        <p>Explore Creativity, Technology and Innovation.</p>
+        <a href="#about" class="btn">Explore More →</a>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello Everyone! Welcome to my personal website.
+        I am passionate about technology, creativity
+        and learning new things.
+        This website is created using HTML, CSS and JavaScript.
+    </p>
+</section>
+
+<section id="services">
+    <h2>My Interests</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">💻</div>
+            <h3>Web Development</h3>
+            <p>Creating beautiful and responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🐍</div>
+            <h3>Python</h3>
+            <p>Learning programming and solving problems.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🚀</div>
+            <h3>Technology</h3>
+            <p>Exploring new technologies and innovations.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Thank You!</h2>
+    <p>Thanks for visiting my website.</p>
+    <br>
+    <button class="btn" onclick="welcome()">Click Here ✨</button>
+</section>
+
+<footer>
+    <p>© 2026 My Creative World | Designed with ❤️</p>
+</footer>
+
+<script>
+function welcome() {
+    alert("Thank you for visiting my website! ❤️");
+}
+</script>
+
+</body>
+</html>
