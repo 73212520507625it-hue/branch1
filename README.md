@@ -10,7 +10,7 @@
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #fdf8f7;
+            background-color: #fdf8f8;
             color: #444;
         }
         header {
